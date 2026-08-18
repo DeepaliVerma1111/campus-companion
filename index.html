@@ -1,0 +1,1159 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Campus Companion</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+</head>
+
+<body>
+
+    <!-- ================= SIDEBAR ================= -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <div class="logo-box">
+                C
+            </div>
+
+            <div>
+                <h2>Campus</h2>
+                <p>Companion</p>
+            </div>
+
+        </div>
+
+
+        <div class="menu-section">
+
+            <p class="menu-title">MAIN</p>
+
+<a href="index.html" class="menu-item">
+    <span>⌂</span>
+    Dashboard
+</a>
+
+<a href="schedule.html" class="menu-item">
+    <span>▣</span>
+    Schedule
+</a>
+
+<a href="assignments.html" class="menu-item">
+    <span>✓</span>
+    Assignments
+</a>
+
+<a href="attendance.html" class="menu-item">
+    <span>◔</span>
+    Attendance
+</a>
+
+<p class="menu-title">TOOLS</p>
+
+<a href="gpa.html" class="menu-item">
+    <span>▤</span>
+    GPA Calculator
+</a>
+
+<a href="timer.html" class="menu-item">
+    <span>◷</span>
+    Study Timer
+</a>
+
+<a href="notes.html" class="menu-item">
+    <span>□</span>
+    Notes
+</a>
+
+<a href="goals.html" class="menu-item">
+    <span>☆</span>
+    Goals
+</a>
+
+            
+
+          
+        </div>
+
+
+        <div class="sidebar-bottom">
+
+          <a href="settings.html" class="menu-item">
+    <span>⚙</span>
+    Settings
+</a>
+
+
+            <div class="student-profile">
+
+                <div class="avatar">
+                    DV
+                </div>
+
+                <div>
+                    <h4>Deepali Verma</h4>
+                    <p>CSE Student</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- ================= MAIN ================= -->
+
+    <main class="main">
+
+
+        <!-- ================= TOP BAR ================= -->
+
+        <header class="topbar">
+
+            <div class="search">
+
+                <span>⌕</span>
+
+                <input
+                    type="text"
+                    placeholder="Search..."
+                >
+
+            </div>
+
+
+            <div class="top-right">
+
+                <button class="notification">
+                    ♧
+                </button>
+
+                <button class="theme">
+                    ☾
+                </button>
+
+
+                <div class="top-user">
+
+                    <div class="avatar">
+                        DV
+                    </div>
+
+                    <div>
+                        <h4>Deepali</h4>
+                        <p>CSE Student</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <!-- ================= PAGE ================= -->
+
+        <section class="page">
+```html
+<!-- ================= WELCOME ================= -->
+
+<div class="welcome">
+
+    <div>
+
+        <p class="hello">
+            Good morning 👋
+        </p>
+
+        <h1>
+            Welcome back, Deepali!
+        </h1>
+
+        <p class="welcome-text">
+            Here's what's happening with your academics today.
+        </p>
+
+    </div>
+
+<div class="date-box">
+
+    <span class="date-day">
+        SATURDAY
+    </span>
+
+    <strong class="date-number">
+        08
+    </strong>
+
+    <span class="date-month">
+        AUGUST
+    </span>
+
+    <span class="date-year">
+        2026
+    </span>
+
+</div>
+</div>
+
+
+
+<!-- ================= SUMMARY CARDS ================= -->
+
+<div class="dashboard-stats">
+
+
+    <div class="card dashboard-stat">
+
+        <div class="stat-top">
+
+            <span>Attendance</span>
+
+            <div class="stat-icon">
+                ◔
+            </div>
+
+        </div>
+
+       <h2 id="dashboard-attendance">86%</h2>
+
+        <div class="stat-progress">
+
+            <div
+                class="stat-progress-fill"
+                style="width: 86%;">
+            </div>
+
+        </div>
+
+        <p>Good attendance</p>
+
+    </div>
+
+
+
+    <div class="card dashboard-stat">
+
+        <div class="stat-top">
+
+            <span>Current GPA</span>
+
+            <div class="stat-icon">
+                ★
+            </div>
+
+        </div>
+
+        <h2 id="dashboard-gpa">7.8</h2>
+
+        <p class="stat-description">
+            Keep working towards 8.5+
+        </p>
+
+    </div>
+
+
+
+    <div class="card dashboard-stat">
+
+        <div class="stat-top">
+
+            <span>Assignments</span>
+
+            <div class="stat-icon">
+                ✓
+            </div>
+
+        </div>
+
+        <h2>4</h2>
+
+        <p class="stat-description">
+            Pending assignments
+        </p>
+
+    </div>
+
+
+
+    <div class="card dashboard-stat">
+
+        <div class="stat-top">
+
+            <span>Study Time</span>
+
+            <div class="stat-icon">
+                ◷
+            </div>
+
+        </div>
+
+        <h2>1h 25m</h2>
+
+        <p class="stat-description">
+            Today's focus time
+        </p>
+
+    </div>
+
+</div>
+
+
+
+<!-- ================= MAIN DASHBOARD ================= -->
+
+<div class="dashboard-grid">
+
+
+    <!-- TODAY'S SCHEDULE -->
+
+    <div class="card schedule-card">
+
+        <div class="card-header">
+
+            <div>
+
+                <h2>
+                    Today's Schedule
+                </h2>
+
+                <p>
+                    Saturday, 8 August
+                </p>
+
+            </div>
+
+            <a
+                href="schedule.html"
+                class="view-link"
+            >
+                View all →
+            </a>
+
+        </div>
+
+
+
+        <div class="dashboard-class">
+
+            <div class="class-time">
+                10:00
+            </div>
+
+            <div class="class-line"></div>
+
+            <div class="class-info">
+
+                <h3>
+                    Data Structures
+                </h3>
+
+                <p>
+                    Room 204 • Dr. Sharma
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="dashboard-class">
+
+            <div class="class-time">
+                12:00
+            </div>
+
+            <div class="class-line"></div>
+
+            <div class="class-info">
+
+                <h3>
+                    Mathematics
+                </h3>
+
+                <p>
+                    Room 112 • Prof. Mehta
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="dashboard-class">
+
+            <div class="class-time">
+                14:00
+            </div>
+
+            <div class="class-line"></div>
+
+            <div class="class-info">
+
+                <h3>
+                    Web Development
+                </h3>
+
+                <p>
+                    Lab 3 • Mr. Verma
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- UPCOMING ASSIGNMENTS -->
+
+    <div class="card assignment-card">
+
+        <div class="card-header">
+
+            <div>
+
+                <h2>
+                    Upcoming Assignments
+                </h2>
+
+                <p>
+                    Don't miss your deadlines
+                </p>
+
+            </div>
+
+            <a
+                href="assignments.html"
+                class="view-link"
+            >
+                View all →
+            </a>
+
+        </div>
+
+
+
+        <div class="dashboard-assignment">
+
+            <div class="assignment-icon">
+                DS
+            </div>
+
+            <div>
+
+                <h3>
+                    Binary Tree Assignment
+                </h3>
+
+                <p>
+                    Data Structures
+                </p>
+
+            </div>
+
+            <span class="due-soon">
+                Tomorrow
+            </span>
+
+        </div>
+
+
+
+        <div class="dashboard-assignment">
+
+            <div class="assignment-icon">
+                M
+            </div>
+
+            <div>
+
+                <h3>
+                    Calculus Worksheet
+                </h3>
+
+                <p>
+                    Mathematics
+                </p>
+
+            </div>
+
+            <span class="due-normal">
+                3 days
+            </span>
+
+        </div>
+
+
+
+        <div class="dashboard-assignment">
+
+            <div class="assignment-icon">
+                W
+            </div>
+
+            <div>
+
+                <h3>
+                    Portfolio Update
+                </h3>
+
+                <p>
+                    Web Development
+                </p>
+
+            </div>
+
+            <span class="due-normal">
+                5 days
+            </span>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- ================= BOTTOM SECTION ================= -->
+
+<div class="dashboard-bottom">
+
+
+    <!-- CURRENT GOALS -->
+
+    <div class="card dashboard-goals">
+
+        <div class="card-header">
+
+            <div>
+
+                <h2>
+                    Current Goals
+                </h2>
+
+                <p>
+                    Keep moving forward
+                </p>
+
+            </div>
+
+            <a
+                href="goals.html"
+                class="view-link"
+            >
+                View goals →
+            </a>
+
+        </div>
+
+
+
+        <div class="goal-dashboard-item">
+
+            <div>
+
+                <h3 class="dashboard-goal-text">
+    Complete 10 LeetCode Problems
+</h3>
+
+                <div class="goal-mini-progress">
+
+                    <div style="width: 60%;"></div>
+
+                </div>
+
+            </div>
+
+            <span>
+                60%
+            </span>
+
+        </div>
+
+
+
+        <div class="goal-dashboard-item">
+
+            <div>
+
+                <h3>
+                    Improve Semester GPA
+                </h3>
+
+                <div class="goal-mini-progress">
+
+                    <div style="width: 75%;"></div>
+
+                </div>
+
+            </div>
+
+            <span>
+                75%
+            </span>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- QUICK ACTIONS -->
+
+    <div class="card quick-actions">
+
+        <div class="card-header">
+
+            <div>
+
+                <h2>
+                    Quick Actions
+                </h2>
+
+                <p>
+                    Get things done faster
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="quick-action-grid">
+
+
+            <a
+                href="gpa.html"
+                class="quick-action"
+            >
+
+                <span>🧮</span>
+
+                <p>
+                    Calculate GPA
+                </p>
+
+            </a>
+
+
+
+            <a
+                href="timer.html"
+                class="quick-action"
+            >
+
+                <span>⏱️</span>
+
+                <p>
+                    Start Timer
+                </p>
+
+            </a>
+
+
+
+            <a
+                href="notes.html"
+                class="quick-action"
+            >
+
+                <span>📝</span>
+
+                <p>
+                    Add Note
+                </p>
+
+            </a>
+
+
+
+            <a
+                href="goals.html"
+                class="quick-action"
+            >
+
+                <span>🎯</span>
+
+                <p>
+                    Add Goal
+                </p>
+
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+```
+
+<!-- ================= ACADEMIC ANALYTICS ================= -->
+
+<div class="card analytics-card">
+
+    <div class="card-header">
+
+        <div>
+            <h2>Academic Progress</h2>
+
+            <p>
+                Your overall academic performance
+            </p>
+        </div>
+
+        <span class="analytics-badge">
+            This Semester
+        </span>
+
+    </div>
+
+
+    <div class="analytics-grid">
+
+
+        <!-- ATTENDANCE -->
+
+        <div class="analytics-item">
+
+            <div class="analytics-top">
+
+                <span>Attendance</span>
+
+               <strong id="analytics-attendance">86%</strong>
+            </div>
+
+            <div class="analytics-bar">
+
+                <div
+                    class="analytics-fill"
+                    style="width: 86%;"
+                ></div>
+
+            </div>
+
+            <small>
+                Good standing
+            </small>
+
+        </div>
+
+
+
+        <!-- GPA -->
+
+        <div class="analytics-item">
+
+            <div class="analytics-top">
+
+                <span>Current GPA</span>
+
+                <strong id="analytics-gpa">
+                    7.8
+                </strong>
+
+            </div>
+
+            <div class="analytics-bar">
+
+                <div
+                    class="analytics-fill"
+                    id="gpa-progress"
+                    style="width: 78%;"
+                ></div>
+
+            </div>
+
+            <small>
+                Target: 8.5+
+            </small>
+
+        </div>
+
+
+
+        <!-- ASSIGNMENTS -->
+
+        <div class="analytics-item">
+
+            <div class="analytics-top">
+
+                <span>Assignments</span>
+
+                <strong id="analytics-assignments">67%</strong>
+
+            </div>
+
+            <div class="analytics-bar">
+
+                <div
+                    class="analytics-fill"
+                    style="width: 67%;"
+                ></div>
+
+            </div>
+
+           <small id="analytics-assignment-text">
+    8 of 12 completed
+</small>
+        </div>
+
+
+
+        <!-- STUDY TIME -->
+
+        <div class="analytics-item">
+
+            <div class="analytics-top">
+
+                <span>Study Time</span>
+
+               <strong id="analytics-study-time">
+    1h 25m
+</strong>
+            </div>
+
+            <div class="analytics-bar">
+
+                <div
+                    class="analytics-fill"
+                    style="width: 71%;"
+                ></div>
+
+            </div>
+
+            <small>
+                Daily target: 2 hours
+            </small>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- ================= WEEKLY STUDY CHART ================= -->
+
+<div class="card study-chart-card">
+
+    <div class="card-header">
+
+        <div>
+
+            <h2>Weekly Study Activity</h2>
+
+            <p>
+                Track your study hours throughout the week.
+            </p>
+
+        </div>
+
+<span class="chart-total">
+    12 hrs
+</span>
+
+    </div>
+
+
+    <div class="study-chart">
+
+        <div class="chart-day">
+
+            <span>Mon</span>
+
+            <div class="chart-column">
+
+                <div
+                    class="chart-bar"
+                    style="height: 55%;"
+                ></div>
+
+            </div>
+
+            <small>2h</small>
+
+        </div>
+
+
+        <div class="chart-day">
+
+            <span>Tue</span>
+
+            <div class="chart-column">
+
+                <div
+                    class="chart-bar"
+                    style="height: 85%;"
+                ></div>
+
+            </div>
+
+            <small>3h</small>
+
+        </div>
+
+
+        <div class="chart-day">
+
+            <span>Wed</span>
+
+            <div class="chart-column">
+
+                <div
+                    class="chart-bar"
+                    style="height: 40%;"
+                ></div>
+
+            </div>
+
+            <small>1.5h</small>
+
+        </div>
+
+
+        <div class="chart-day">
+
+            <span>Thu</span>
+
+            <div class="chart-column">
+
+                <div
+                    class="chart-bar"
+                    style="height: 70%;"
+                ></div>
+
+            </div>
+
+            <small>2.5h</small>
+
+        </div>
+
+
+        <div class="chart-day">
+
+            <span>Fri</span>
+
+            <div class="chart-column">
+
+                <div
+                    class="chart-bar"
+                    style="height: 55%;"
+                ></div>
+
+            </div>
+
+            <small>2h</small>
+
+        </div>
+
+
+        <div class="chart-day">
+
+            <span>Sat</span>
+
+            <div class="chart-column">
+
+                <div
+                    class="chart-bar"
+                    style="height: 30%;"
+                ></div>
+
+            </div>
+
+            <small>1h</small>
+
+        </div>
+
+
+        <div class="chart-day">
+
+            <span>Sun</span>
+
+            <div class="chart-column">
+
+                <div
+                    class="chart-bar"
+                    style="height: 0%;"
+                ></div>
+
+            </div>
+
+            <small>0h</small>
+
+        </div>
+
+    </div>
+
+</div>
+        </section>
+
+    </main>
+<script>
+
+const themeButton =
+    document.querySelector(".theme");
+
+
+if (localStorage.getItem("darkMode") === "true") {
+
+    document.body.classList.add("dark-mode");
+
+}
+
+
+themeButton.addEventListener(
+    "click",
+    function() {
+
+        document.body.classList.toggle(
+            "dark-mode"
+        );
+
+
+        if (
+            document.body.classList.contains(
+                "dark-mode"
+            )
+        ) {
+
+            localStorage.setItem(
+                "darkMode",
+                "true"
+            );
+
+        }
+
+        else {
+
+            localStorage.setItem(
+                "darkMode",
+                "false"
+            );
+
+        }
+
+    }
+);
+
+</script>
+<script>
+
+const savedGPA =
+    localStorage.getItem("currentGPA");
+
+const dashboardGPA =
+    document.getElementById("dashboard-gpa");
+
+
+if (savedGPA !== null) {
+
+    dashboardGPA.textContent =
+        savedGPA;
+
+}
+const analyticsGPA =
+    document.getElementById("analytics-gpa");
+
+const gpaProgress =
+    document.getElementById("gpa-progress");
+
+if (savedGPA !== null) {
+
+    analyticsGPA.textContent =
+        savedGPA;
+
+    gpaProgress.style.width =
+        (parseFloat(savedGPA) * 10) + "%";
+
+}
+
+</script>
+<script>
+
+const savedGoals =
+    JSON.parse(
+        localStorage.getItem("campusGoals")
+    );
+
+
+if (savedGoals && savedGoals.length > 0) {
+
+    const dashboardGoalTexts =
+        document.querySelectorAll(
+            ".dashboard-goal-text"
+        );
+
+
+    savedGoals
+        .slice(0, 2)
+        .forEach(function(goal, index) {
+
+            if (dashboardGoalTexts[index]) {
+
+                dashboardGoalTexts[index].textContent =
+                    goal.text;
+
+            }
+
+        });
+
+}
+
+</script>
+<script>
+
+const attendance =
+    document.getElementById("dashboard-attendance");
+
+const analyticsAttendance =
+    document.getElementById("analytics-attendance");
+
+if (attendance) {
+
+    attendance.textContent = "86%";
+
+}
+
+if (analyticsAttendance) {
+
+    analyticsAttendance.textContent = "86%";
+
+}
+ const analyticsAssignments =
+        document.getElementById("analytics-assignments");
+
+    const analyticsAssignmentText =
+        document.getElementById(
+            "analytics-assignment-text"
+        );
+
+</script>
+</body>
+
+</html>

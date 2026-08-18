@@ -1,0 +1,415 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Schedule | Campus Companion</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <div class="logo-box">
+                C
+            </div>
+
+            <div>
+                <h2>Campus</h2>
+                <p>Companion</p>
+            </div>
+
+        </div>
+
+
+        <p class="menu-title">MAIN</p>
+
+        <a href="index.html" class="menu-item">
+            <span>⌂</span>
+            Dashboard
+        </a>
+
+        <a href="schedule.html" class="menu-item active">
+            <span>▣</span>
+            Schedule
+        </a>
+
+        <a href="assignments.html" class="menu-item">
+            <span>✓</span>
+            Assignments
+        </a>
+
+        <a href="attendance.html" class="menu-item">
+            <span>◔</span>
+            Attendance
+        </a>
+
+
+        <p class="menu-title">TOOLS</p>
+
+        <a href="gpa.html" class="menu-item">
+            <span>▤</span>
+            GPA Calculator
+        </a>
+
+        <a href="timer.html" class="menu-item">
+            <span>◷</span>
+            Study Timer
+        </a>
+
+        <a href="notes.html" class="menu-item">
+            <span>□</span>
+            Notes
+        </a>
+
+        <a href="goals.html" class="menu-item">
+            <span>☆</span>
+            Goals
+        </a>
+
+
+        <div class="sidebar-bottom">
+
+            <a href="settings.html" class="menu-item">
+                <span>⚙</span>
+                Settings
+            </a>
+
+            <div class="student-profile">
+
+                <div class="avatar">
+                    DV
+                </div>
+
+                <div>
+                    <h4>Deepali Verma</h4>
+                    <p>CSE Student</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- MAIN -->
+
+    <main class="main">
+
+        <header class="topbar">
+
+            <div class="search">
+
+                <span>⌕</span>
+
+                <input
+                    type="text"
+                    placeholder="Search..."
+                >
+
+            </div>
+
+            <div class="top-right">
+
+                <button class="notification">
+                    ♧
+                </button>
+
+                <button class="theme">
+                    ☾
+                </button>
+
+                <div class="top-user">
+
+                    <div class="avatar">
+                        DV
+                    </div>
+
+                    <div>
+                        <h4>Deepali</h4>
+                        <p>CSE Student</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <section class="page">
+
+            <div class="welcome">
+
+                <div>
+
+                    <p class="hello">
+                        Academic Planner
+                    </p>
+
+                    <h1>
+                        My Schedule
+                    </h1>
+
+                    <p class="welcome-text">
+                        Keep track of your classes throughout the week.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- WEEK SELECTOR -->
+
+            <div class="week-selector">
+
+                <button>←</button>
+
+                <h2>
+                    August 3 – August 9, 2026
+                </h2>
+
+                <button>→</button>
+
+            </div>
+
+
+
+            <!-- TIMETABLE -->
+
+            <div class="schedule-card">
+
+                <div class="schedule-grid">
+
+                    <div class="schedule-header">
+                        Time
+                    </div>
+
+                    <div class="schedule-header">
+                        Monday
+                    </div>
+
+                    <div class="schedule-header">
+                        Tuesday
+                    </div>
+
+                    <div class="schedule-header">
+                        Wednesday
+                    </div>
+
+                    <div class="schedule-header">
+                        Thursday
+                    </div>
+
+                    <div class="schedule-header">
+                        Friday
+                    </div>
+
+
+                    <!-- 9 AM -->
+
+                    <div class="time">
+                        9:00 AM
+                    </div>
+
+                    <div class="class-box blue">
+                        <strong>Data Structures</strong>
+                        <small>Room B-204</small>
+                    </div>
+
+                    <div></div>
+
+                    <div class="class-box purple">
+                        <strong>Mathematics</strong>
+                        <small>Room A-101</small>
+                    </div>
+
+                    <div></div>
+
+                    <div class="class-box green">
+                        <strong>Data Structures</strong>
+                        <small>Room B-204</small>
+                    </div>
+
+
+                    <!-- 10 AM -->
+
+                    <div class="time">
+                        10:00 AM
+                    </div>
+
+                    <div></div>
+
+                    <div class="class-box orange">
+                        <strong>Java Programming</strong>
+                        <small>Lab 3</small>
+                    </div>
+
+                    <div></div>
+
+                    <div class="class-box blue">
+                        <strong>Mathematics</strong>
+                        <small>Room A-101</small>
+                    </div>
+
+                    <div></div>
+
+
+                    <!-- 11 AM -->
+
+                    <div class="time">
+                        11:00 AM
+                    </div>
+
+                    <div class="class-box purple">
+                        <strong>Physics</strong>
+                        <small>Room C-102</small>
+                    </div>
+
+                    <div></div>
+
+                    <div class="class-box blue">
+                        <strong>Web Development</strong>
+                        <small>Lab 2</small>
+                    </div>
+
+                    <div></div>
+
+                    <div class="class-box purple">
+                        <strong>Physics</strong>
+                        <small>Room C-102</small>
+                    </div>
+
+
+                    <!-- 12 PM -->
+
+                    <div class="time">
+                        12:00 PM
+                    </div>
+
+                    <div></div>
+
+                    <div class="class-box green">
+                        <strong>Web Development</strong>
+                        <small>Lab 2</small>
+                    </div>
+
+                    <div class="class-box orange">
+                        <strong>Java Programming</strong>
+                        <small>Lab 3</small>
+                    </div>
+
+                    <div></div>
+
+                    <div class="class-box green">
+                        <strong>Mathematics</strong>
+                        <small>Room A-101</small>
+                    </div>
+
+
+                    <!-- 1 PM -->
+
+                    <div class="time">
+                        1:00 PM
+                    </div>
+
+                    <div class="break">
+                        Lunch Break
+                    </div>
+
+                    <div class="break">
+                        Lunch Break
+                    </div>
+
+                    <div class="break">
+                        Lunch Break
+                    </div>
+
+                    <div class="break">
+                        Lunch Break
+                    </div>
+
+                    <div class="break">
+                        Lunch Break
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+    <script>
+
+const themeButton =
+    document.querySelector(".theme");
+
+
+if (localStorage.getItem("darkMode") === "true") {
+
+    document.body.classList.add("dark-mode");
+
+}
+
+
+themeButton.addEventListener(
+    "click",
+    function() {
+
+        document.body.classList.toggle(
+            "dark-mode"
+        );
+
+
+        if (
+            document.body.classList.contains(
+                "dark-mode"
+            )
+        ) {
+
+            localStorage.setItem(
+                "darkMode",
+                "true"
+            );
+
+        }
+
+        else {
+
+            localStorage.setItem(
+                "darkMode",
+                "false"
+            );
+
+        }
+
+    }
+);
+
+</script>
+
+</body>
+
+</html>

@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Notes | Campus Companion</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+    <div class="logo">
+
+        <div class="logo-box">
+            C
+        </div>
+
+        <div>
+            <h2>Campus</h2>
+            <p>Companion</p>
+        </div>
+
+    </div>
+
+
+    <p class="menu-title">MAIN</p>
+
+    <a href="index.html" class="menu-item">
+        <span>⌂</span>
+        Dashboard
+    </a>
+
+    <a href="schedule.html" class="menu-item">
+        <span>▣</span>
+        Schedule
+    </a>
+
+    <a href="assignments.html" class="menu-item">
+        <span>✓</span>
+        Assignments
+    </a>
+
+    <a href="attendance.html" class="menu-item">
+        <span>◔</span>
+        Attendance
+    </a>
+
+
+    <p class="menu-title">TOOLS</p>
+
+    <a href="gpa.html" class="menu-item">
+        <span>▤</span>
+        GPA Calculator
+    </a>
+
+    <a href="timer.html" class="menu-item">
+        <span>◷</span>
+        Study Timer
+    </a>
+
+    <a href="notes.html" class="menu-item active">
+        <span>□</span>
+        Notes
+    </a>
+
+    <a href="goals.html" class="menu-item">
+        <span>☆</span>
+        Goals
+    </a>
+
+
+    <div class="sidebar-bottom">
+
+        <a href="settings.html" class="menu-item">
+            <span>⚙</span>
+            Settings
+        </a>
+
+        <div class="student-profile">
+
+            <div class="avatar">
+                DV
+            </div>
+
+            <div>
+
+                <h4>Deepali Verma</h4>
+
+                <p>CSE Student</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</aside>
+
+
+<!-- MAIN -->
+
+<main class="main">
+
+
+<header class="topbar">
+
+    <div class="search">
+
+        <span>⌕</span>
+
+        <input
+            type="text"
+            placeholder="Search notes..."
+        >
+
+    </div>
+
+
+    <div class="top-right">
+
+        <button class="notification">
+            ♧
+        </button>
+
+        <button class="theme">
+            ☾
+        </button>
+
+        <div class="top-user">
+
+            <div class="avatar">
+                DV
+            </div>
+
+            <div>
+
+                <h4>Deepali</h4>
+
+                <p>CSE Student</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+<section class="page">
+
+
+<div class="welcome">
+
+    <div>
+
+        <p class="hello">
+            Quick Study Notes
+        </p>
+
+        <h1>
+            My Notes
+        </h1>
+
+        <p class="welcome-text">
+            Save important ideas, reminders and study material.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- ADD NOTE -->
+
+<div class="card note-editor">
+
+    <div class="card-header">
+
+        <div>
+
+            <h2>
+                Create a Note
+            </h2>
+
+            <p>
+                Write something you want to remember.
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <input
+        type="text"
+        id="noteTitle"
+        class="note-title-input"
+        placeholder="Note title"
+    >
+
+
+    <textarea
+        id="noteText"
+        placeholder="Write your note here..."
+    ></textarea>
+
+
+    <div class="note-editor-bottom">
+
+        <select id="noteCategory">
+
+            <option>
+                General
+            </option>
+
+            <option>
+                Data Structures
+            </option>
+
+            <option>
+                Mathematics
+            </option>
+
+            <option>
+                Java
+            </option>
+
+            <option>
+                Web Development
+            </option>
+
+        </select>
+
+
+        <button
+            id="saveNote"
+            class="calculate-button"
+        >
+            + Save Note
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- NOTES -->
+
+<div class="notes-heading">
+
+    <h2>
+        Saved Notes
+    </h2>
+
+    <span id="noteCount">
+        0 notes
+    </span>
+
+</div>
+
+
+<div
+    id="notesContainer"
+    class="notes-grid"
+>
+
+</div>
+
+
+</section>
+
+</main>
+
+
+<script>
+
+let notes =
+    JSON.parse(localStorage.getItem("campusNotes")) || [];
+
+
+const titleInput =
+    document.getElementById("noteTitle");
+
+const textInput =
+    document.getElementById("noteText");
+
+const categoryInput =
+    document.getElementById("noteCategory");
+
+const saveButton =
+    document.getElementById("saveNote");
+
+const notesContainer =
+    document.getElementById("notesContainer");
+
+const noteCount =
+    document.getElementById("noteCount");
+
+
+function displayNotes() {
+
+    notesContainer.innerHTML = "";
+
+    noteCount.textContent =
+        notes.length + " notes";
+
+
+    notes.forEach(function(note, index) {
+
+        const noteCard =
+            document.createElement("div");
+
+        noteCard.className =
+            "note-card";
+
+
+        noteCard.innerHTML = `
+
+            <div class="note-card-top">
+
+                <span class="note-category">
+                    ${note.category}
+                </span>
+
+                <button
+                    onclick="deleteNote(${index})"
+                    class="delete-note"
+                >
+                    ×
+                </button>
+
+            </div>
+
+            <h3>
+                ${note.title}
+            </h3>
+
+            <p>
+                ${note.text}
+            </p>
+
+        `;
+
+
+        notesContainer.appendChild(noteCard);
+
+    });
+
+}
+
+
+saveButton.addEventListener(
+    "click",
+    function() {
+
+        const title =
+            titleInput.value.trim();
+
+        const text =
+            textInput.value.trim();
+
+        const category =
+            categoryInput.value;
+
+
+        if (title === "" || text === "") {
+
+            alert("Please enter a title and note.");
+
+            return;
+
+        }
+
+
+        const newNote = {
+
+            title: title,
+
+            text: text,
+
+            category: category
+
+        };
+
+
+        notes.push(newNote);
+
+
+        localStorage.setItem(
+            "campusNotes",
+            JSON.stringify(notes)
+        );
+
+
+        titleInput.value = "";
+
+        textInput.value = "";
+
+        displayNotes();
+
+    }
+);
+
+
+function deleteNote(index) {
+
+    notes.splice(index, 1);
+
+
+    localStorage.setItem(
+        "campusNotes",
+        JSON.stringify(notes)
+    );
+
+
+    displayNotes();
+
+}
+
+
+displayNotes();
+
+</script>
+<script>
+
+const themeButton =
+    document.querySelector(".theme");
+
+
+if (localStorage.getItem("darkMode") === "true") {
+
+    document.body.classList.add("dark-mode");
+
+}
+
+
+themeButton.addEventListener(
+    "click",
+    function() {
+
+        document.body.classList.toggle(
+            "dark-mode"
+        );
+
+
+        if (
+            document.body.classList.contains(
+                "dark-mode"
+            )
+        ) {
+
+            localStorage.setItem(
+                "darkMode",
+                "true"
+            );
+
+        }
+
+        else {
+
+            localStorage.setItem(
+                "darkMode",
+                "false"
+            );
+
+        }
+
+    }
+);
+
+</script>
+
+</body>
+
+</html>

@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Study Timer | Campus Companion</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+
+<!-- SIDEBAR -->
+
+<aside class="sidebar">
+
+    <div class="logo">
+
+        <div class="logo-box">
+            C
+        </div>
+
+        <div>
+            <h2>Campus</h2>
+            <p>Companion</p>
+        </div>
+
+    </div>
+
+
+    <p class="menu-title">MAIN</p>
+
+    <a href="index.html" class="menu-item">
+        <span>⌂</span>
+        Dashboard
+    </a>
+
+    <a href="schedule.html" class="menu-item">
+        <span>▣</span>
+        Schedule
+    </a>
+
+    <a href="assignments.html" class="menu-item">
+        <span>✓</span>
+        Assignments
+    </a>
+
+    <a href="attendance.html" class="menu-item">
+        <span>◔</span>
+        Attendance
+    </a>
+
+
+    <p class="menu-title">TOOLS</p>
+
+    <a href="gpa.html" class="menu-item">
+        <span>▤</span>
+        GPA Calculator
+    </a>
+
+    <a href="timer.html" class="menu-item active">
+        <span>◷</span>
+        Study Timer
+    </a>
+
+    <a href="notes.html" class="menu-item">
+        <span>□</span>
+        Notes
+    </a>
+
+    <a href="goals.html" class="menu-item">
+        <span>☆</span>
+        Goals
+    </a>
+
+
+    <div class="sidebar-bottom">
+
+        <a href="settings.html" class="menu-item">
+            <span>⚙</span>
+            Settings
+        </a>
+
+        <div class="student-profile">
+
+            <div class="avatar">
+                DV
+            </div>
+
+            <div>
+                <h4>Deepali Verma</h4>
+                <p>CSE Student</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</aside>
+
+
+
+<!-- MAIN -->
+
+<main class="main">
+
+
+<header class="topbar">
+
+    <div class="search">
+
+        <span>⌕</span>
+
+        <input
+            type="text"
+            placeholder="Search..."
+        >
+
+    </div>
+
+
+    <div class="top-right">
+
+        <button class="notification">
+            ♧
+        </button>
+
+        <button class="theme">
+            ☾
+        </button>
+
+        <div class="top-user">
+
+            <div class="avatar">
+                DV
+            </div>
+
+            <div>
+                <h4>Deepali</h4>
+                <p>CSE Student</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+
+<section class="page">
+
+
+<div class="welcome">
+
+    <div>
+
+        <p class="hello">
+            Focus & Productivity
+        </p>
+
+        <h1>
+            Study Timer
+        </h1>
+
+        <p class="welcome-text">
+            Stay focused and make your study sessions count.
+        </p>
+
+    </div>
+
+</div>
+
+
+
+<div class="timer-layout">
+
+
+    <!-- TIMER -->
+
+    <div class="card timer-card">
+
+        <p class="timer-label">
+            Focus Session
+        </p>
+
+
+        <div class="timer-circle">
+
+            <span id="timer">
+                25:00
+            </span>
+
+        </div>
+
+
+        <p id="timer-status">
+            Ready to focus?
+        </p>
+
+
+        <div class="timer-buttons">
+
+            <button
+                id="startTimer"
+                class="calculate-button"
+            >
+                Start
+            </button>
+
+            <button
+                id="resetTimer"
+                class="add-subject"
+            >
+                Reset
+            </button>
+
+        </div>
+
+
+        <div class="timer-modes">
+
+            <button class="timer-mode active-mode">
+                25 min
+            </button>
+
+            <button class="timer-mode">
+                15 min
+            </button>
+
+            <button class="timer-mode">
+                5 min
+            </button>
+
+        </div>
+
+    </div>
+
+
+
+    <!-- PRODUCTIVITY -->
+
+    <div class="card productivity-card">
+
+        <div class="card-header">
+
+            <div>
+
+                <h2>
+                    Today's Focus
+                </h2>
+
+                <p>
+                    Your study statistics
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="productivity-stat">
+
+            <div class="productivity-icon">
+                ⏱
+            </div>
+
+            <div>
+
+                <span>
+                    Focus Time
+                </span>
+
+                <strong>
+                    1h 25m
+                </strong>
+
+            </div>
+
+        </div>
+
+
+        <div class="productivity-stat">
+
+            <div class="productivity-icon">
+                ✓
+            </div>
+
+            <div>
+
+                <span>
+                    Sessions Completed
+                </span>
+
+                <strong>
+                    3
+                </strong>
+
+            </div>
+
+        </div>
+
+
+        <div class="productivity-stat">
+
+            <div class="productivity-icon">
+                ★
+            </div>
+
+            <div>
+
+                <span>
+                    Current Streak
+                </span>
+
+                <strong>
+                    4 days
+                </strong>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<div class="card study-tip">
+
+    <div class="tip-icon">
+        💡
+    </div>
+
+    <div>
+
+        <h3>
+            Study Tip
+        </h3>
+
+        <p>
+            Try studying for 25 minutes without distractions,
+            then take a short 5-minute break. This technique
+            is called the Pomodoro Technique.
+        </p>
+
+    </div>
+
+</div>
+
+
+</section>
+
+</main>
+
+
+<script>
+
+let time = 25 * 60;
+
+let timerInterval = null;
+
+
+const timerDisplay =
+    document.getElementById("timer");
+
+const startButton =
+    document.getElementById("startTimer");
+
+const resetButton =
+    document.getElementById("resetTimer");
+
+const statusText =
+    document.getElementById("timer-status");
+
+const modeButtons =
+    document.querySelectorAll(".timer-mode");
+
+
+
+/* =========================
+   UPDATE TIMER
+========================= */
+
+function updateTimer() {
+
+    let minutes =
+        Math.floor(time / 60);
+
+    let seconds =
+        time % 60;
+
+
+    if (seconds < 10) {
+
+        seconds =
+            "0" + seconds;
+
+    }
+
+
+    timerDisplay.textContent =
+        minutes + ":" + seconds;
+
+}
+
+
+
+/* =========================
+   START TIMER
+========================= */
+
+startButton.addEventListener(
+    "click",
+    function() {
+
+        if (timerInterval !== null) {
+
+            return;
+
+        }
+
+
+        statusText.textContent =
+            "Stay focused...";
+
+
+        timerInterval =
+            setInterval(
+                function() {
+
+                    time--;
+
+                    updateTimer();
+
+
+                    if (time <= 0) {
+
+                        clearInterval(
+                            timerInterval
+                        );
+
+                        timerInterval =
+                            null;
+
+
+                        statusText.textContent =
+                            "Session complete!";
+
+                    }
+
+                },
+                1000
+            );
+
+    }
+);
+
+
+
+/* =========================
+   RESET TIMER
+========================= */
+
+resetButton.addEventListener(
+    "click",
+    function() {
+
+        clearInterval(
+            timerInterval
+        );
+
+
+        timerInterval =
+            null;
+
+
+        time =
+            25 * 60;
+
+
+        updateTimer();
+
+
+        statusText.textContent =
+            "Ready to focus?";
+
+    }
+);
+
+
+
+/* =========================
+   TIMER MODES
+========================= */
+
+modeButtons.forEach(
+    function(button) {
+
+        button.addEventListener(
+            "click",
+            function() {
+
+
+                /* Stop current timer */
+
+                clearInterval(
+                    timerInterval
+                );
+
+                timerInterval =
+                    null;
+
+
+                /* Remove active class */
+
+                modeButtons.forEach(
+                    function(btn) {
+
+                        btn.classList.remove(
+                            "active-mode"
+                        );
+
+                    }
+                );
+
+
+                /* Add active class */
+
+                button.classList.add(
+                    "active-mode"
+                );
+
+
+                /* Select time */
+
+                if (
+                    button.textContent
+                    .includes("25")
+                ) {
+
+                    time =
+                        25 * 60;
+
+                    statusText.textContent =
+                        "Ready to focus?";
+
+                }
+
+
+                else if (
+                    button.textContent
+                    .includes("15")
+                ) {
+
+                    time =
+                        15 * 60;
+
+                    statusText.textContent =
+                        "Short study session";
+
+                }
+
+
+                else if (
+                    button.textContent
+                    .includes("5")
+                ) {
+
+                    time =
+                        5 * 60;
+
+                    statusText.textContent =
+                        "Take a short break";
+
+                }
+
+
+                updateTimer();
+
+            }
+        );
+
+    }
+);
+
+
+updateTimer();
+
+</script>
+<script>
+
+const themeButton =
+    document.querySelector(".theme");
+
+
+if (localStorage.getItem("darkMode") === "true") {
+
+    document.body.classList.add("dark-mode");
+
+}
+
+
+themeButton.addEventListener(
+    "click",
+    function() {
+
+        document.body.classList.toggle(
+            "dark-mode"
+        );
+
+
+        if (
+            document.body.classList.contains(
+                "dark-mode"
+            )
+        ) {
+
+            localStorage.setItem(
+                "darkMode",
+                "true"
+            );
+
+        }
+
+        else {
+
+            localStorage.setItem(
+                "darkMode",
+                "false"
+            );
+
+        }
+
+    }
+);
+
+</script>
+</body>
+
+</html>

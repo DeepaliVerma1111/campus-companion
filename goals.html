@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Goals | Campus Companion</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+</head>
+
+
+<body>
+
+
+<!-- ================= SIDEBAR ================= -->
+
+<aside class="sidebar">
+
+    <div class="logo">
+
+        <div class="logo-box">
+            C
+        </div>
+
+        <div>
+            <h2>Campus</h2>
+            <p>Companion</p>
+        </div>
+
+    </div>
+
+
+    <p class="menu-title">MAIN</p>
+
+
+    <a href="index.html" class="menu-item">
+        <span>⌂</span>
+        Dashboard
+    </a>
+
+
+    <a href="schedule.html" class="menu-item">
+        <span>▣</span>
+        Schedule
+    </a>
+
+
+    <a href="assignments.html" class="menu-item">
+        <span>✓</span>
+        Assignments
+    </a>
+
+
+    <a href="attendance.html" class="menu-item">
+        <span>◔</span>
+        Attendance
+    </a>
+
+
+    <p class="menu-title">TOOLS</p>
+
+
+    <a href="gpa.html" class="menu-item">
+        <span>▤</span>
+        GPA Calculator
+    </a>
+
+
+    <a href="timer.html" class="menu-item">
+        <span>◷</span>
+        Study Timer
+    </a>
+
+
+    <a href="notes.html" class="menu-item">
+        <span>□</span>
+        Notes
+    </a>
+
+
+    <a href="goals.html" class="menu-item active">
+        <span>☆</span>
+        Goals
+    </a>
+
+
+    <div class="sidebar-bottom">
+
+        <a href="settings.html" class="menu-item">
+            <span>⚙</span>
+            Settings
+        </a>
+
+
+        <div class="student-profile">
+
+            <div class="avatar">
+                DV
+            </div>
+
+
+            <div>
+
+                <h4>Deepali Verma</h4>
+
+                <p>CSE Student</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</aside>
+
+
+
+<!-- ================= MAIN ================= -->
+
+<main class="main">
+
+
+<header class="topbar">
+
+    <div class="search">
+
+        <span>⌕</span>
+
+        <input
+            type="text"
+            placeholder="Search goals..."
+        >
+
+    </div>
+
+
+    <div class="top-right">
+
+        <button class="notification">
+            ♧
+        </button>
+
+
+        <button class="theme">
+            ☾
+        </button>
+
+
+        <div class="top-user">
+
+            <div class="avatar">
+                DV
+            </div>
+
+
+            <div>
+
+                <h4>Deepali</h4>
+
+                <p>CSE Student</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+
+<section class="page">
+
+
+<div class="welcome">
+
+    <div>
+
+        <p class="hello">
+            Personal Growth
+        </p>
+
+        <h1>
+            My Goals
+        </h1>
+
+        <p class="welcome-text">
+            Set goals, track your progress and stay motivated.
+        </p>
+
+    </div>
+
+</div>
+
+
+
+<!-- ================= GOAL FORM ================= -->
+
+<div class="card goal-form">
+
+    <div class="card-header">
+
+        <div>
+
+            <h2>
+                Create a Goal
+            </h2>
+
+            <p>
+                What do you want to achieve?
+            </p>
+
+        </div>
+
+    </div>
+
+
+    <div class="goal-input-row">
+
+        <input
+            type="text"
+            id="goalInput"
+            placeholder="e.g. Complete 5 LeetCode problems"
+        >
+
+
+        <select id="goalCategory">
+
+            <option>
+                Study
+            </option>
+
+            <option>
+                Coding
+            </option>
+
+            <option>
+                Personal
+            </option>
+
+            <option>
+                University
+            </option>
+
+        </select>
+
+
+        <button
+            id="addGoal"
+            class="calculate-button"
+        >
+            + Add Goal
+        </button>
+
+    </div>
+
+</div>
+
+
+
+<!-- ================= GOAL STATS ================= -->
+
+<div class="goal-stats">
+
+
+    <div class="goal-stat card">
+
+        <div class="goal-stat-icon">
+            🎯
+        </div>
+
+        <div>
+
+            <span>
+                Total Goals
+            </span>
+
+            <strong id="totalGoals">
+                0
+            </strong>
+
+        </div>
+
+    </div>
+
+
+    <div class="goal-stat card">
+
+        <div class="goal-stat-icon green-goal">
+            ✓
+        </div>
+
+        <div>
+
+            <span>
+                Completed
+            </span>
+
+            <strong id="completedGoals">
+                0
+            </strong>
+
+        </div>
+
+    </div>
+
+
+    <div class="goal-stat card">
+
+        <div class="goal-stat-icon orange-goal">
+            ◷
+        </div>
+
+        <div>
+
+            <span>
+                In Progress
+            </span>
+
+            <strong id="progressGoals">
+                0
+            </strong>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- ================= GOALS ================= -->
+
+<div class="goals-heading">
+
+    <h2>
+        Current Goals
+    </h2>
+
+</div>
+
+
+<div
+    id="goalsContainer"
+    class="goals-grid"
+>
+
+</div>
+
+
+</section>
+
+</main>
+
+
+
+<script>
+
+
+let goals =
+    JSON.parse(localStorage.getItem("campusGoals")) || [];
+
+
+const goalInput =
+    document.getElementById("goalInput");
+
+
+const goalCategory =
+    document.getElementById("goalCategory");
+
+
+const addGoalButton =
+    document.getElementById("addGoal");
+
+
+const goalsContainer =
+    document.getElementById("goalsContainer");
+
+
+const totalGoals =
+    document.getElementById("totalGoals");
+
+
+const completedGoals =
+    document.getElementById("completedGoals");
+
+
+const progressGoals =
+    document.getElementById("progressGoals");
+
+
+
+function displayGoals() {
+
+    goalsContainer.innerHTML = "";
+
+
+    let completed = 0;
+
+
+    goals.forEach(function(goal, index) {
+
+
+        if (goal.completed) {
+
+            completed++;
+
+        }
+
+
+        const goalCard =
+            document.createElement("div");
+
+
+        goalCard.className =
+            "goal-card card";
+
+
+        goalCard.innerHTML = `
+
+            <div class="goal-card-top">
+
+                <span class="goal-category">
+                    ${goal.category}
+                </span>
+
+                <button
+                    class="delete-goal"
+                    onclick="deleteGoal(${index})"
+                >
+                    ×
+                </button>
+
+            </div>
+
+
+            <h3>
+                ${goal.text}
+            </h3>
+
+
+            <div class="goal-progress">
+
+                <div
+                    class="goal-progress-fill"
+                    style="width:${goal.completed ? 100 : 40}%"
+                ></div>
+
+            </div>
+
+
+            <div class="goal-bottom">
+
+                <span>
+                    ${goal.completed ? "Completed" : "In Progress"}
+                </span>
+
+                <button
+                    class="complete-button"
+                    onclick="completeGoal(${index})"
+                >
+                    ${goal.completed ? "Completed ✓" : "Mark Complete"}
+                </button>
+
+            </div>
+
+        `;
+
+
+        goalsContainer.appendChild(goalCard);
+
+    });
+
+
+    totalGoals.textContent =
+        goals.length;
+
+
+    completedGoals.textContent =
+        completed;
+
+
+    progressGoals.textContent =
+        goals.length - completed;
+
+}
+
+
+
+addGoalButton.addEventListener(
+    "click",
+    function() {
+
+
+        const text =
+            goalInput.value.trim();
+
+
+        const category =
+            goalCategory.value;
+
+
+        if (text === "") {
+
+            alert("Please enter a goal.");
+
+            return;
+
+        }
+
+
+        const newGoal = {
+
+            text: text,
+
+            category: category,
+
+            completed: false
+
+        };
+
+
+        goals.push(newGoal);
+
+
+        localStorage.setItem(
+            "campusGoals",
+            JSON.stringify(goals)
+        );
+
+
+        goalInput.value = "";
+
+
+        displayGoals();
+
+    }
+);
+
+
+
+function completeGoal(index) {
+
+    goals[index].completed =
+        !goals[index].completed;
+
+
+    localStorage.setItem(
+        "campusGoals",
+        JSON.stringify(goals)
+    );
+
+
+    displayGoals();
+
+}
+
+
+
+function deleteGoal(index) {
+
+    goals.splice(index, 1);
+
+
+    localStorage.setItem(
+        "campusGoals",
+        JSON.stringify(goals)
+    );
+
+
+    displayGoals();
+
+}
+
+
+
+displayGoals();
+
+</script>
+
+<script>
+
+const themeButton =
+    document.querySelector(".theme");
+
+
+if (localStorage.getItem("darkMode") === "true") {
+
+    document.body.classList.add("dark-mode");
+
+}
+
+
+themeButton.addEventListener(
+    "click",
+    function() {
+
+        document.body.classList.toggle(
+            "dark-mode"
+        );
+
+
+        if (
+            document.body.classList.contains(
+                "dark-mode"
+            )
+        ) {
+            localStorage.setItem(
+                "darkMode",
+                "true"
+            );
+
+        }
+
+        else {
+
+            localStorage.setItem(
+                "darkMode",
+                "false"
+            );
+
+        }
+
+    }
+);
+
+</script>
+</body>
+
+</html>

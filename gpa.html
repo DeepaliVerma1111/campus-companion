@@ -1,0 +1,777 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>GPA Calculator | Campus Companion</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- ================= SIDEBAR ================= -->
+
+<aside class="sidebar">
+
+    <div class="logo">
+
+        <div class="logo-box">
+            C
+        </div>
+
+        <div>
+            <h2>Campus</h2>
+            <p>Companion</p>
+        </div>
+
+    </div>
+
+
+    <p class="menu-title">MAIN</p>
+
+
+    <a href="index.html" class="menu-item">
+
+        <span>⌂</span>
+
+        Dashboard
+
+    </a>
+
+
+    <a href="schedule.html" class="menu-item">
+
+        <span>▣</span>
+
+        Schedule
+
+    </a>
+
+
+    <a href="assignments.html" class="menu-item">
+
+        <span>✓</span>
+
+        Assignments
+
+    </a>
+
+
+    <a href="attendance.html" class="menu-item">
+
+        <span>◔</span>
+
+        Attendance
+
+    </a>
+
+
+
+    <p class="menu-title">TOOLS</p>
+
+
+    <a href="gpa.html" class="menu-item active">
+
+        <span>▤</span>
+
+        GPA Calculator
+
+    </a>
+
+
+   <a href="timer.html" class="menu-item">
+
+    <span>◷</span>
+    Study Timer
+
+</a>
+
+
+<a href="notes.html" class="menu-item">
+
+    <span>□</span>
+    Notes
+
+</a>
+
+
+<a href="goals.html" class="menu-item">
+
+    <span>☆</span>
+    Goals
+
+</a>
+
+
+
+<div class="sidebar-bottom">
+
+    <a href="settings.html" class="menu-item">
+
+        <span>⚙</span>
+        Settings
+
+    </a>
+
+
+        <div class="student-profile">
+
+            <div class="avatar">
+                DV
+            </div>
+
+            <div>
+
+                <h4>Deepali Verma</h4>
+
+                <p>CSE Student</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</aside>
+
+
+
+<!-- ================= MAIN ================= -->
+
+<main class="main">
+
+
+    <!-- TOPBAR -->
+
+    <header class="topbar">
+
+        <div class="search">
+
+            <span>⌕</span>
+
+            <input
+                type="text"
+                placeholder="Search..."
+            >
+
+        </div>
+
+
+        <div class="top-right">
+
+            <button class="notification">
+                ♧
+            </button>
+
+            <button class="theme">
+                ☾
+            </button>
+
+
+            <div class="top-user">
+
+                <div class="avatar">
+                    DV
+                </div>
+
+                <div>
+
+                    <h4>Deepali</h4>
+
+                    <p>CSE Student</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- PAGE -->
+
+    <section class="page">
+
+
+        <div class="welcome">
+
+            <div>
+
+                <p class="hello">
+                    Academic Calculator
+                </p>
+
+                <h1>
+                    GPA Calculator
+                </h1>
+
+                <p class="welcome-text">
+                    Calculate your semester GPA easily.
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- GPA LAYOUT -->
+
+        <div class="gpa-layout">
+
+
+            <!-- CALCULATOR -->
+
+            <div class="card gpa-calculator">
+
+                <div class="card-header">
+
+                    <div>
+
+                        <h2>
+                            Enter Your Subjects
+                        </h2>
+
+                        <p>
+                            Add your grade points and credits.
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- TABLE -->
+
+                <div class="gpa-table">
+
+
+                    <div class="gpa-table-header">
+
+                        <span>
+                            Subject
+                        </span>
+
+                        <span>
+                            Credits
+                        </span>
+
+                        <span>
+                            Grade Point
+                        </span>
+
+                    </div>
+
+
+
+                    <div class="gpa-row">
+
+                        <input
+                            type="text"
+                            value="Data Structures"
+                        >
+
+                        <input
+                            type="number"
+                            value="4"
+                        >
+
+                        <input
+                            type="number"
+                            value="8"
+                            min="0"
+                            max="10"
+                        >
+
+                    </div>
+
+
+
+                    <div class="gpa-row">
+
+                        <input
+                            type="text"
+                            value="Mathematics"
+                        >
+
+                        <input
+                            type="number"
+                            value="4"
+                        >
+
+                        <input
+                            type="number"
+                            value="7"
+                            min="0"
+                            max="10"
+                        >
+
+                    </div>
+
+
+
+                    <div class="gpa-row">
+
+                        <input
+                            type="text"
+                            value="Java Programming"
+                        >
+
+                        <input
+                            type="number"
+                            value="3"
+                        >
+
+                        <input
+                            type="number"
+                            value="8"
+                            min="0"
+                            max="10"
+                        >
+
+                    </div>
+
+
+
+                    <div class="gpa-row">
+
+                        <input
+                            type="text"
+                            value="Physics"
+                        >
+
+                        <input
+                            type="number"
+                            value="7"
+                            min="0"
+                            max="10"
+                        >
+
+                        <input
+                            type="number"
+                            value="6"
+                            min="0"
+                            max="10"
+                        >
+
+                    </div>
+
+
+
+                    <div class="gpa-row">
+
+                        <input
+                            type="text"
+                            value="Web Development"
+                        >
+
+                        <input
+                            type="number"
+                            value="3"
+                        >
+
+                        <input
+                            type="number"
+                            value="9"
+                            min="0"
+                            max="10"
+                        >
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="gpa-buttons">
+
+                    <button class="add-subject">
+                        + Add Subject
+                    </button>
+
+                    <button class="calculate-button">
+                        Calculate GPA
+                    </button>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- RESULT -->
+
+            <div class="card gpa-result">
+
+                <p>
+                    Your Semester GPA
+                </p>
+
+                <div class="gpa-number">
+                    7.8
+                </div>
+
+                <div class="gpa-label">
+                    Good Performance
+                </div>
+
+
+                <div class="gpa-progress">
+
+                    <div
+                        class="gpa-progress-fill"
+                        style="width:78%"
+                    ></div>
+
+                </div>
+
+
+                <div class="gpa-details">
+
+                    <div>
+
+                        <span>
+                            Total Credits
+                        </span>
+
+                        <strong>
+                            17
+                        </strong>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>
+                            Grade Scale
+                        </span>
+
+                        <strong>
+                            10.0
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+  
+
+        <div class="gpa-info-grid">
+
+
+            <div class="card">
+
+                <div class="info-icon">
+                    💡
+                </div>
+
+                <h3>
+                    How it works
+                </h3>
+
+                <p>
+                    GPA is calculated using your grade points
+                    multiplied by the credits of each subject.
+                </p>
+
+            </div>
+
+
+
+            <div class="card">
+
+                <div class="info-icon">
+                    📈
+                </div>
+
+                <h3>
+                    Improve your GPA
+                </h3>
+
+                <p>
+                    Focus more on subjects with higher credit
+                    values because they have a bigger impact
+                    on your overall GPA.
+                </p>
+
+            </div>
+
+
+
+            <div class="card">
+
+                <div class="info-icon">
+                    🎯
+                </div>
+
+                <h3>
+                    Set your target
+                </h3>
+
+                <p>
+                    Track your semester performance and
+                    work towards your target CGPA.
+                </p>
+
+            </div>
+
+        </div>
+
+
+    </section>
+
+</main>
+<script>
+
+const calculateButton =
+    document.querySelector(".calculate-button");
+
+const addSubjectButton =
+    document.querySelector(".add-subject");
+
+const gpaTable =
+    document.querySelector(".gpa-table");
+
+const gpaNumber =
+    document.querySelector(".gpa-number");
+
+const totalCredits =
+    document.querySelector(".gpa-details strong");
+
+const gpaLabel =
+    document.querySelector(".gpa-label");
+
+
+
+addSubjectButton.addEventListener(
+    "click",
+    function() {
+
+        const row =
+            document.createElement("div");
+
+        row.className =
+            "gpa-row";
+
+
+        row.innerHTML = `
+
+            <input
+                type="text"
+                placeholder="Subject name"
+            >
+
+            <input
+                type="number"
+                placeholder="Credits"
+                min="1"
+            >
+
+            <input
+                type="number"
+                placeholder="Grade Point"
+                min="0"
+                max="10"
+            >
+
+        `;
+
+
+        gpaTable.appendChild(row);
+
+    }
+);
+
+
+
+/* =========================
+   CALCULATE GPA
+========================= */
+
+calculateButton.addEventListener(
+    "click",
+    function() {
+
+        const rows =
+            document.querySelectorAll(".gpa-row");
+
+
+        let totalCreditsValue = 0;
+
+        let totalPoints = 0;
+
+
+        rows.forEach(function(row) {
+
+            const inputs =
+                row.querySelectorAll("input");
+
+
+            const credits =
+                Number(inputs[1].value);
+
+
+            const gradePoint =
+                Number(inputs[2].value);
+
+
+            if (
+                credits > 0 &&
+                gradePoint >= 0
+            ) {
+
+                totalCreditsValue +=
+                    credits;
+
+
+                totalPoints +=
+                    credits * gradePoint;
+
+            }
+
+        });
+
+
+        if (totalCreditsValue === 0) {
+
+            alert(
+                "Please enter valid credits and grade points."
+            );
+
+            return;
+
+        }
+
+
+        const gpa =
+            totalPoints /
+            totalCreditsValue;
+
+
+        gpaNumber.textContent =
+            gpa.toFixed(2);
+
+localStorage.setItem(
+    "currentGPA",
+    gpa.toFixed(2)
+);
+        totalCredits.textContent =
+            totalCreditsValue;
+
+
+        /* GPA MESSAGE */
+
+        if (gpa >= 8.5) {
+
+            gpaLabel.textContent =
+                "Excellent Performance";
+
+        }
+
+        else if (gpa >= 7) {
+
+            gpaLabel.textContent =
+                "Good Performance";
+
+        }
+
+        else if (gpa >= 5) {
+
+            gpaLabel.textContent =
+                "Keep Improving";
+
+        }
+
+        else {
+
+            gpaLabel.textContent =
+                "Needs Improvement";
+
+        }
+
+    }
+);
+
+</script>
+
+<script>
+
+const themeButton =
+    document.querySelector(".theme");
+
+
+if (localStorage.getItem("darkMode") === "true") {
+
+    document.body.classList.add("dark-mode");
+
+}
+
+
+themeButton.addEventListener(
+    "click",
+    function() {
+
+        document.body.classList.toggle(
+            "dark-mode"
+        );
+
+
+        if (
+            document.body.classList.contains(
+                "dark-mode"
+            )
+        ) {
+
+            localStorage.setItem(
+                "darkMode",
+                "true"
+            );
+
+        }
+
+        else {
+
+            localStorage.setItem(
+                "darkMode",
+                "false"
+            );
+
+        }
+
+    }
+);
+
+</script>
+
+</body>
+
+</html>

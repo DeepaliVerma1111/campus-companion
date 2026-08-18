@@ -1,0 +1,711 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Attendance | Campus Companion</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+</head>
+
+
+<body>
+
+
+<!-- ================= SIDEBAR ================= -->
+
+<aside class="sidebar">
+
+    <div class="logo">
+
+        <div class="logo-box">
+            C
+        </div>
+
+        <div>
+            <h2>Campus</h2>
+            <p>Companion</p>
+        </div>
+
+    </div>
+
+
+    <p class="menu-title">MAIN</p>
+
+
+    <a href="index.html" class="menu-item">
+
+        <span>⌂</span>
+
+        Dashboard
+
+    </a>
+
+
+    <a href="schedule.html" class="menu-item">
+
+        <span>▣</span>
+
+        Schedule
+
+    </a>
+
+
+    <a href="assignments.html" class="menu-item">
+
+        <span>✓</span>
+
+        Assignments
+
+    </a>
+
+
+    <a href="attendance.html" class="menu-item active">
+
+        <span>◔</span>
+
+        Attendance
+
+    </a>
+
+
+
+    <p class="menu-title">TOOLS</p>
+
+
+    <a href="gpa.html" class="menu-item">
+
+        <span>▤</span>
+
+        GPA Calculator
+
+    </a>
+
+
+   <a href="timer.html" class="menu-item">
+
+    <span>◷</span>
+
+    Study Timer
+
+</a>
+
+
+<a href="notes.html" class="menu-item">
+
+    <span>□</span>
+
+    Notes
+
+</a>
+
+
+<a href="goals.html" class="menu-item">
+
+    <span>☆</span>
+
+    Goals
+
+</a>
+
+
+
+    <div class="sidebar-bottom">
+
+       <a href="settings.html" class="menu-item">
+    <span>⚙</span>
+    Settings
+</a>
+
+
+        <div class="student-profile">
+
+            <div class="avatar">
+                DV
+            </div>
+
+            <div>
+
+                <h4>Deepali Verma</h4>
+
+                <p>CSE Student</p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</aside>
+
+
+
+<!-- ================= MAIN ================= -->
+
+<main class="main">
+
+
+    <!-- TOPBAR -->
+
+    <header class="topbar">
+
+        <div class="search">
+
+            <span>⌕</span>
+
+            <input
+                type="text"
+                placeholder="Search..."
+            >
+
+        </div>
+
+
+        <div class="top-right">
+
+            <button class="notification">
+                ♧
+            </button>
+
+            <button class="theme">
+                ☾
+            </button>
+
+
+            <div class="top-user">
+
+                <div class="avatar">
+                    DV
+                </div>
+
+                <div>
+
+                    <h4>Deepali</h4>
+
+                    <p>CSE Student</p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- PAGE -->
+
+    <section class="page">
+
+
+        <!-- TITLE -->
+
+        <div class="welcome">
+
+            <div>
+
+                <p class="hello">
+                    Academic Performance
+                </p>
+
+                <h1>
+                    Attendance
+                </h1>
+
+                <p class="welcome-text">
+                    Keep track of your attendance and maintain your eligibility.
+                </p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- OVERALL ATTENDANCE -->
+
+        <div class="attendance-overview">
+
+
+            <div class="overall-card">
+
+                <div class="circle">
+
+                    <div>
+
+                        <strong>86%</strong>
+
+                        <span>Overall</span>
+
+                    </div>
+
+                </div>
+
+
+                <div>
+
+                    <h2>
+                        Good Attendance
+                    </h2>
+
+                    <p>
+                        You're maintaining a healthy attendance percentage.
+                    </p>
+
+                    <span class="status-good">
+                        ● Above minimum requirement
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="attendance-info">
+
+                <div>
+
+                    <span>Classes Attended</span>
+
+                    <strong>86</strong>
+
+                </div>
+
+
+                <div>
+
+                    <span>Classes Missed</span>
+
+                    <strong>14</strong>
+
+                </div>
+
+
+                <div>
+
+                    <span>Total Classes</span>
+
+                    <strong>100</strong>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- SUBJECT ATTENDANCE -->
+
+        <div class="card attendance-card">
+
+            <div class="card-header">
+
+                <div>
+
+                    <h2>
+                        Subject-wise Attendance
+                    </h2>
+
+                    <p>
+                        Attendance details for each subject
+                    </p>
+
+                </div>
+
+
+                <select>
+
+                    <option>
+                        Current Semester
+                    </option>
+
+                    <option>
+                        Previous Semester
+                    </option>
+
+                </select>
+
+            </div>
+
+
+
+            <!-- SUBJECT 1 -->
+
+            <div class="attendance-row">
+
+                <div class="subject-name">
+
+                    <div class="subject-circle purple-circle">
+                        DS
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Data Structures
+                        </strong>
+
+                        <span>
+                            23 / 25 classes
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="attendance-progress">
+
+                    <div class="bar">
+
+                        <div
+                            class="bar-fill"
+                            style="width:92%"
+                        ></div>
+
+                    </div>
+
+                </div>
+
+
+                <strong class="percentage">
+                    92%
+                </strong>
+
+            </div>
+
+
+
+            <!-- SUBJECT 2 -->
+
+            <div class="attendance-row">
+
+                <div class="subject-name">
+
+                    <div class="subject-circle green-circle">
+                        MA
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Mathematics
+                        </strong>
+
+                        <span>
+                            21 / 25 classes
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="attendance-progress">
+
+                    <div class="bar">
+
+                        <div
+                            class="bar-fill green-bar"
+                            style="width:84%"
+                        ></div>
+
+                    </div>
+
+                </div>
+
+
+                <strong class="percentage">
+                    84%
+                </strong>
+
+            </div>
+
+
+
+            <!-- SUBJECT 3 -->
+
+            <div class="attendance-row">
+
+                <div class="subject-name">
+
+                    <div class="subject-circle orange-circle">
+                        JP
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Java Programming
+                        </strong>
+
+                        <span>
+                            19 / 25 classes
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="attendance-progress">
+
+                    <div class="bar">
+
+                        <div
+                            class="bar-fill orange-bar"
+                            style="width:76%"
+                        ></div>
+
+                    </div>
+
+                </div>
+
+
+                <strong class="percentage">
+                    76%
+                </strong>
+
+            </div>
+
+
+
+            <!-- SUBJECT 4 -->
+
+            <div class="attendance-row warning-row">
+
+                <div class="subject-name">
+
+                    <div class="subject-circle red-circle">
+                        PH
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Physics
+                        </strong>
+
+                        <span>
+                            17 / 25 classes
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="attendance-progress">
+
+                    <div class="bar">
+
+                        <div
+                            class="bar-fill red-bar"
+                            style="width:68%"
+                        ></div>
+
+                    </div>
+
+                </div>
+
+
+                <strong class="percentage red-text">
+                    68%
+                </strong>
+
+            </div>
+
+
+
+            <!-- SUBJECT 5 -->
+
+            <div class="attendance-row">
+
+                <div class="subject-name">
+
+                    <div class="subject-circle purple-circle">
+                        WD
+                    </div>
+
+                    <div>
+
+                        <strong>
+                            Web Development
+                        </strong>
+
+                        <span>
+                            22 / 25 classes
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <div class="attendance-progress">
+
+                    <div class="bar">
+
+                        <div
+                            class="bar-fill"
+                            style="width:88%"
+                        ></div>
+
+                    </div>
+
+                </div>
+
+
+                <strong class="percentage">
+                    88%
+                </strong>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- ATTENDANCE TIPS -->
+
+        <div class="attendance-tips">
+
+
+            <div class="tip-card">
+
+                <div class="tip-icon">
+                    ✓
+                </div>
+
+                <div>
+
+                    <h3>
+                        Safe Zone
+                    </h3>
+
+                    <p>
+                        Attendance above 85% is considered excellent.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="tip-card">
+
+                <div class="tip-icon warning-icon">
+                    !
+                </div>
+
+                <div>
+
+                    <h3>
+                        Watch Out
+                    </h3>
+
+                    <p>
+                        Physics attendance is below the 75% requirement.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="tip-card">
+
+                <div class="tip-icon">
+                    ★
+                </div>
+
+                <div>
+
+                    <h3>
+                        Keep Going
+                    </h3>
+
+                    <p>
+                        Attend your upcoming classes regularly.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </section>
+
+</main>
+
+<script>
+
+const themeButton =
+    document.querySelector(".theme");
+
+
+if (localStorage.getItem("darkMode") === "true") {
+
+    document.body.classList.add("dark-mode");
+
+}
+
+
+themeButton.addEventListener(
+    "click",
+    function() {
+
+        document.body.classList.toggle(
+            "dark-mode"
+        );
+
+
+        if (
+            document.body.classList.contains(
+                "dark-mode"
+            )
+        ) {
+
+            localStorage.setItem(
+                "darkMode",
+                "true"
+            );
+
+        }
+
+        else {
+
+            localStorage.setItem(
+                "darkMode",
+                "false"
+            );
+
+        }
+
+    }
+);
+
+</script>
+</body>
+
+</html>

@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Assignments | Campus Companion</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        rel="preconnect"
+        href="https://fonts.googleapis.com"
+    >
+
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+</head>
+
+<body>
+
+
+<aside class="sidebar">
+
+    <div class="logo">
+
+        <div class="logo-box">
+            C
+        </div>
+
+        <div>
+            <h2>Campus</h2>
+            <p>Companion</p>
+        </div>
+
+    </div>
+
+
+    <p class="menu-title">MAIN</p>
+
+    <a href="index.html" class="menu-item">
+        <span>⌂</span>
+        Dashboard
+    </a>
+
+    <a href="schedule.html" class="menu-item">
+        <span>▣</span>
+        Schedule
+    </a>
+
+    <a href="assignments.html" class="menu-item active">
+        <span>✓</span>
+        Assignments
+    </a>
+
+    <a href="attendance.html" class="menu-item">
+        <span>◔</span>
+        Attendance
+    </a>
+
+
+    <p class="menu-title">TOOLS</p>
+
+    <a href="gpa.html" class="menu-item">
+        <span>▤</span>
+        GPA Calculator
+    </a>
+
+    <a href="#" class="menu-item">
+        <span>◷</span>
+        Study Timer
+    </a>
+
+    <a href="#" class="menu-item">
+        <span>□</span>
+        Notes
+    </a>
+
+    <a href="#" class="menu-item">
+        <span>☆</span>
+        Goals
+    </a>
+
+
+    <div class="sidebar-bottom">
+
+        <a href="#" class="menu-item">
+            <span>⚙</span>
+            Settings
+        </a>
+
+        <div class="student-profile">
+
+            <div class="avatar">
+                DV
+            </div>
+
+            <div>
+                <h4>Deepali Verma</h4>
+                <p>CSE Student</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</aside>
+
+
+
+<main class="main">
+
+
+<header class="topbar">
+
+    <div class="search">
+
+        <span>⌕</span>
+
+        <input
+            type="text"
+            placeholder="Search assignments..."
+        >
+
+    </div>
+
+
+    <div class="top-right">
+
+        <button class="notification">
+            ♧
+        </button>
+
+        <button class="theme">
+            ☾
+        </button>
+
+        <div class="top-user">
+
+            <div class="avatar">
+                DV
+            </div>
+
+            <div>
+                <h4>Deepali</h4>
+                <p>CSE Student</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</header>
+
+
+
+<section class="page">
+
+
+<div class="welcome">
+
+    <div>
+
+        <p class="hello">
+            Stay organized
+        </p>
+
+        <h1>
+            Assignments
+        </h1>
+
+        <p class="welcome-text">
+            Keep track of your academic tasks and deadlines.
+        </p>
+
+    </div>
+
+
+<button
+    class="add-button"
+    onclick="addAssignment()"
+>
+    + Add Assignment
+</button>
+
+</div>
+
+
+
+<div class="assignment-stats">
+
+    <div class="assignment-stat">
+
+        <span class="assignment-icon purple">
+            ✓
+        </span>
+
+        <div>
+            <p>Completed</p>
+            <strong>8</strong>
+        </div>
+
+    </div>
+
+
+    <div class="assignment-stat">
+
+        <span class="assignment-icon orange">
+            ◷
+        </span>
+
+        <div>
+            <p>Pending</p>
+            <strong>4</strong>
+        </div>
+
+    </div>
+
+
+    <div class="assignment-stat">
+
+        <span class="assignment-icon red">
+            !
+        </span>
+
+        <div>
+            <p>Due Soon</p>
+            <strong>2</strong>
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<div class="assignment-grid">
+
+
+<div class="assignment-card">
+
+    <div class="assignment-top">
+
+        <span class="subject-tag purple-tag">
+            Web Development
+        </span>
+
+        <span class="priority high">
+            High
+        </span>
+
+    </div>
+
+
+    <h2>
+        Campus Companion Project
+    </h2>
+
+    <p>
+        Build a responsive university management website.
+    </p>
+
+
+   <div class="assignment-bottom">
+
+    <span>
+        📅 Aug 12
+    </span>
+
+    <button
+        class="complete-btn"
+        onclick="markComplete(this)"
+    >
+        Mark Complete
+    </button>
+
+</div>
+
+
+    <div class="bar">
+
+        <div
+            class="bar-fill"
+            style="width:70%"
+        ></div>
+
+    </div>
+
+</div>
+
+
+
+<div class="assignment-card">
+
+    <div class="assignment-top">
+
+        <span class="subject-tag green-tag">
+            Data Structures
+        </span>
+
+        <span class="priority medium">
+            Medium
+        </span>
+
+    </div>
+
+
+    <h2>
+        Linked List Assignment
+    </h2>
+
+    <p>
+        Complete questions on linked lists and recursion.
+    </p>
+
+
+    <div class="assignment-bottom">
+
+        <span>
+            📅 Aug 15
+        </span>
+
+        <span>
+            40% complete
+        </span>
+
+    </div>
+
+
+    <div class="bar">
+
+        <div
+            class="bar-fill green-bar"
+            style="width:40%"
+        ></div>
+
+    </div>
+
+</div>
+
+
+
+<div class="assignment-card">
+
+    <div class="assignment-top">
+
+        <span class="subject-tag orange-tag">
+            Mathematics
+        </span>
+
+        <span class="priority low">
+            Low
+        </span>
+
+    </div>
+
+
+    <h2>
+        Integration Worksheet
+    </h2>
+
+    <p>
+        Solve the assigned integration problems.
+    </p>
+
+
+<div class="assignment-bottom">
+
+    <span>
+        📅 Aug 18
+    </span>
+
+    <button
+        class="complete-btn"
+        onclick="markComplete(this)"
+    >
+        Mark Complete
+    </button>
+
+</div>
+
+
+    <div class="bar">
+
+        <div
+            class="bar-fill orange-bar"
+            style="width:20%"
+        ></div>
+
+    </div>
+
+</div>
+
+
+
+<div class="assignment-card completed-card">
+
+    <div class="assignment-top">
+
+        <span class="subject-tag purple-tag">
+            Physics
+        </span>
+
+        <span class="completed">
+            Completed
+        </span>
+
+    </div>
+
+
+    <h2>
+        Physics Lab Report
+    </h2>
+
+    <p>
+        Prepare the report for the recent laboratory experiment.
+    </p>
+
+
+    <div class="assignment-bottom">
+
+        <span>
+            ✓ Completed
+        </span>
+
+        <span>
+            100%
+        </span>
+
+    </div>
+
+
+    <div class="bar">
+
+        <div
+            class="bar-fill"
+            style="width:100%"
+        ></div>
+
+    </div>
+
+</div>
+
+
+</div>
+
+</section>
+
+</main>
+<script>
+
+const themeButton =
+    document.querySelector(".theme");
+
+
+if (localStorage.getItem("darkMode") === "true") {
+
+    document.body.classList.add("dark-mode");
+
+}
+
+
+themeButton.addEventListener(
+    "click",
+    function() {
+
+        document.body.classList.toggle(
+            "dark-mode"
+        );
+
+
+        if (
+            document.body.classList.contains(
+                "dark-mode"
+            )
+        ) {
+
+            localStorage.setItem(
+                "darkMode",
+                "true"
+            );
+
+        }
+
+        else {
+
+            localStorage.setItem(
+                "darkMode",
+                "false"
+            );
+
+        }
+
+    }
+);
+
+
+
+function markComplete(button) {
+
+    button.textContent = "✓ Completed";
+
+    button.classList.add("completed");
+
+    const card =
+        button.closest(".assignment-card");
+
+    const progressBar =
+        card.querySelector(".bar-fill");
+
+    progressBar.style.width = "100%";
+
+    updateAssignmentCounts();
+
+}
+
+
+function updateAssignmentCounts() {
+
+    const cards =
+        document.querySelectorAll(
+            ".assignment-card"
+        );
+
+    let completed = 0;
+
+    cards.forEach(function(card) {
+
+        if (
+            card.querySelector(".completed")
+        ) {
+            completed++;
+        }
+
+    });
+
+
+    const total = cards.length;
+
+    const pending =
+        total - completed;
+
+
+    document.getElementById(
+        "completed-count"
+    ).textContent = completed;
+
+
+    document.getElementById(
+        "pending-count"
+    ).textContent = pending;
+
+}
+
+
+updateAssignmentCounts();
+function addAssignment() {
+
+    const title =
+        prompt("Enter assignment name:");
+
+    if (!title) {
+        return;
+    }
+
+    const subject =
+        prompt("Enter subject:");
+
+    if (!subject) {
+        return;
+    }
+
+    alert(
+        "Assignment added: " + title
+    );
+
+}
+</script>
+
+
+</body>
+
+</html>

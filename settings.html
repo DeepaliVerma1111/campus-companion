@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Settings | Campus Companion</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+</head>
+
+
+<body>
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <div class="logo-box">
+                C
+            </div>
+
+            <div>
+                <h2>Campus</h2>
+                <p>Companion</p>
+            </div>
+
+        </div>
+
+
+        <div class="menu-section">
+
+            <p class="menu-title">MAIN</p>
+
+            <a href="index.html" class="menu-item">
+                <span>⌂</span>
+                Dashboard
+            </a>
+
+            <a href="schedule.html" class="menu-item">
+                <span>▣</span>
+                Schedule
+            </a>
+
+            <a href="assignments.html" class="menu-item">
+                <span>✓</span>
+                Assignments
+            </a>
+
+            <a href="attendance.html" class="menu-item">
+                <span>◔</span>
+                Attendance
+            </a>
+
+
+            <p class="menu-title">TOOLS</p>
+
+            <a href="gpa.html" class="menu-item">
+                <span>▤</span>
+                GPA Calculator
+            </a>
+
+            <a href="timer.html" class="menu-item">
+                <span>◷</span>
+                Study Timer
+            </a>
+
+            <a href="notes.html" class="menu-item">
+                <span>□</span>
+                Notes
+            </a>
+
+            <a href="goals.html" class="menu-item">
+                <span>☆</span>
+                Goals
+            </a>
+
+        </div>
+
+
+        <div class="sidebar-bottom">
+
+            <a href="settings.html" class="menu-item active">
+                <span>⚙</span>
+                Settings
+            </a>
+
+
+            <div class="student-profile">
+
+                <div class="avatar">
+                    DV
+                </div>
+
+                <div>
+                    <h4>Deepali Verma</h4>
+                    <p>CSE Student</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </aside>
+
+
+
+    <main class="main">
+
+        <header class="topbar">
+
+            <div class="search">
+
+                <span>⌕</span>
+
+                <input
+                    type="text"
+                    placeholder="Search..."
+                >
+
+            </div>
+
+
+            <div class="top-right">
+
+                <button class="notification">
+                    ♧
+                </button>
+
+                <button class="theme">
+                    ☾
+                </button>
+
+                <div class="top-user">
+
+                    <div class="avatar">
+                        DV
+                    </div>
+
+                    <div>
+                        <h4>Deepali</h4>
+                        <p>CSE Student</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </header>
+
+
+
+        <section class="page">
+
+            <div>
+
+                <p class="hello">
+                    Customize your experience
+                </p>
+
+                <h1>
+                    Settings
+                </h1>
+
+                <p class="welcome-text">
+                    Manage your Campus Companion preferences.
+                </p>
+
+            </div>
+
+
+            <div class="settings-container">
+
+
+                <div class="card settings-card">
+
+                    <div class="settings-heading">
+
+                        <div>
+                            <h2>Appearance</h2>
+
+                            <p>
+                                Change how Campus Companion looks.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="setting-row">
+
+                        <div>
+
+                            <h3>Dark Mode</h3>
+
+                            <p>
+                                Use dark mode for a darker interface.
+                            </p>
+
+                        </div>
+
+
+                        <button
+                            class="settings-button"
+                            onclick="toggleDarkMode()"
+                        >
+                            Toggle Theme
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="card settings-card">
+
+                    <div class="settings-heading">
+
+                        <div>
+                            <h2>Student Profile</h2>
+
+                            <p>
+                                Your basic student information.
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="setting-row">
+
+                        <div>
+
+                            <h3>Name</h3>
+
+                            <p>
+                                Deepali Verma
+                            </p>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="setting-row">
+
+                        <div>
+
+                            <h3>Course</h3>
+
+                            <p>
+                                CSE Student
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+                <div class="card settings-card">
+
+                    <div class="settings-heading">
+
+                        <div>
+                            <h2>About</h2>
+
+                            <p>
+                                Campus Companion
+                            </p>
+                        </div>
+
+                    </div>
+
+
+                    <div class="setting-row">
+
+                        <div>
+
+                            <h3>Version</h3>
+
+                            <p>
+                                1.0
+                            </p>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+
+    <script>
+
+        const themeButton =
+            document.querySelector(".theme");
+
+
+        if (
+            localStorage.getItem("darkMode") === "true"
+        ) {
+
+            document.body.classList.add(
+                "dark-mode"
+            );
+
+        }
+
+
+        themeButton.addEventListener(
+            "click",
+            function() {
+
+                toggleDarkMode();
+
+            }
+        );
+
+
+        function toggleDarkMode() {
+
+            document.body.classList.toggle(
+                "dark-mode"
+            );
+
+
+            if (
+                document.body.classList.contains(
+                    "dark-mode"
+                )
+            ) {
+
+                localStorage.setItem(
+                    "darkMode",
+                    "true"
+                );
+
+            }
+
+            else {
+
+                localStorage.setItem(
+                    "darkMode",
+                    "false"
+                );
+
+            }
+
+        }
+
+    </script>
+
+</body>
+
+</html>
